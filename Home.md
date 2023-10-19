@@ -1,30 +1,34 @@
 ## Creating a XML file
 
-Untis is able to export its data as xml file ([see official xsd](https://platform.untis.at/downloads/xsd/XmlInterface-3.1.xsd)). You have two options to create a xml file from Untis:
+Untis is able to export its data as xml file ([see official xsd](https://platform.untis.at/downloads/xsd/XmlInterface-3.1.xsd)). You have two options to create a xml file from Untis.
 
-1. You can export your data to XML from within Untis (see `File > Import/Export > Untis > XML-Export`).
+### 1. Interactive
 
-2. You can use the command line to automate this task. 
+You can export your data to XML from within Untis (see `File > Import/Export > Untis > XML-Export`).
 
-    The syntax for exporting a xml file is:
-    ```
-    Untis <Name of your gpn file> /xml[=<Name of output file>]
-    ```
+### 2. Command line
+
+You can use the command line to automate this task. 
+
+The syntax for exporting a xml file is:
+```
+Untis <Name of your gpn file> /xml[=<Name of output file>]
+```
 	
-    Example:
-    ```
-    "c:\Program Files\Untis\2020\Untis" c:\data\sample.gpn /xml=c:\data\export.xml
-    ```
+Example:
+```
+"c:\Program Files\Untis\2020\Untis" c:\data\sample.gpn /xml=c:\data\export.xml
+```
 
-    For Untis MultiUser the syntax is different.  Here the syntax is:
-    ```
-    Untis DB~<School Id>~<School Year Code>~<Version> /xml[=<Name of output file>] /user=<Username> /pw=<Password>
-    ```
+For Untis MultiUser the syntax is different.  Here the syntax is:
+```
+Untis DB~<School Id>~<School Year Code>~<Version> /xml[=<Name of output file>] /user=<Username> /pw=<Password>
+```
 
-    Example:
-    ```
-    "c:\Program Files\Untis\2020\Untis" DB~12345~2020-2021~1 /xml=c:\data\output.xml /user=Administrator /pw=qwertz
-    ```
+Example:
+```
+"c:\Program Files\Untis\2020\Untis" DB~12345~2020-2021~1 /xml=c:\data\output.xml /user=Administrator /pw=qwertz
+```
 	
 :fire: Please have a look at [PSUntis](https://github.com/enbrea/psuntis), a PowerShell Module which encapsulates the Untis command line interface. 	
 	
@@ -66,7 +70,7 @@ var untisDocument = await UntisDocument.LoadAsync("c:\\data\\untis.xml");
 // Write data for each lesson to console output
 foreach (var lesson in untisDocument.Lessons)
 {
-	Console.WriteLine(
+  	Console.WriteLine(
 		$"{lesson.Id}, "+
 		$"{lesson.SubjectId}, " +
 		$"{lesson.TeacherId}, " +
