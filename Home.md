@@ -1,6 +1,6 @@
 ## Creating a XML file
 
-Untis is able to export its data as xml file ([see official xsd](https://platform.untis.at/downloads/xsd/XmlInterface-3.1.xsd)). You have two options to create a xml file from Untis.
+Untis is able to export its data as xml file ([see official xsd](https://www.untis.at/fileadmin/downloads/xsd/XmlInterface-3.5.xsd)). You have two options to create a xml file from Untis.
 
 ### 1. Interactive
 
