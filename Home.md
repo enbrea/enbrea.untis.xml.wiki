@@ -40,24 +40,28 @@ The [UntisDocument](../blob/main/src/UntisDocument.cs) class represents the cont
 
 For each supported Xml type you will find a correspondending entity class.
 
-Class name             | Description
----------------------- | -----------
-UntisClass             | Represents the Untis XML type "XmlClass"
-UntisDepartment        | Represents the Untis XML type "XmlDepartment"
-UntisDescription       | Represents the Untis XML type "XmlDescription"
-UntisGeneralSettings   | Represents the Untis XML type "XmlGeneralSettings"
-UntisHoliday           | Represents the Untis XML type "XmlHoliday"
-UntisLesson            | Represents the Untis XML type "XmlLesson"
-UntisLessonDateScheme  | Represents the Untis XML type "XmlLessonDateScheme"
-UntisLessonsTable      | Represents the Untis XML type "XmlLessonsTable"
-UntisLessonsTableEntry | Represents the Untis XML type "XmlLessonsTableEntry"
-UntisLessonTime        | Represents the Untis XML type "XmlLessonTime"
-UntisRoom              | Represents the Untis XML type "XmlRoom"
-UntisStudent           | Represents the Untis XML type "XmlStudent"
-UntisStudentGroup      | Represents the Untis XML type "XmlStudentGroup"
-UntisSubject           | Represents the Untis XML type "XmlSubject"
-UntisTeacher           | Represents the Untis XML type "XmlTeacher"
-UntisTimeGrid          | Represents the Untis XML type "XmlTimegridSlot"
+Class name                | Description
+------------------------- | -----------
+UntisClass                | Represents the Untis XML type "XmlClass"
+UntisDepartment           | Represents the Untis XML type "XmlDepartment"
+UntisDescription          | Represents the Untis XML type "XmlDescription"
+UntisGeneralSettings      | Represents the Untis XML type "XmlGeneralSettings"
+UntisHoliday              | Represents the Untis XML type "XmlHoliday"
+UntisLesson               | Represents the Untis XML type "XmlLesson"
+UntisLessonDateScheme     | Represents the Untis XML type "XmlLessonDateScheme"
+UntisLessonsTable         | Represents the Untis XML type "XmlLessonsTable"
+UntisLessonsTableEntry    | Represents the Untis XML type "XmlLessonsTableEntry"
+UntisLessonTime           | Represents the Untis XML type "XmlLessonTime"
+UntisReduction            | Represents the Untis XML type "XmlReduction"
+UntisReductionReason      | Represents the Untis XML type "XmlReductionReason"
+UntisRoom                 | Represents the Untis XML type "XmlRoom"
+UntisRoomGroup            | Represents the Untis XML type "XmlRoomGroup"
+UntisStudent              | Represents the Untis XML type "XmlStudent"
+UntisStudentGroup         | Represents the Untis XML type "XmlStudentGroup"
+UntisSubject              | Represents the Untis XML type "XmlSubject"
+UntisTeacher              | Represents the Untis XML type "XmlTeacher"
+UntisTeacherQualification | Represents the Untis XML type "XmlTeacherQualification"
+UntisTimeGrid             | Represents the Untis XML type "XmlTimegridSlot"
 
 ## Example
 
